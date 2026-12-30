@@ -1,8 +1,8 @@
 # shedidntquit
 
-[![make.fun bounty](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772.svg)](https://make.fun/bounties/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
-[![rank](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/visioyou/shedidntquit/rank.svg)](https://make.fun/bounties/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
-[![reward](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/visioyou/shedidntquit/reward.svg)](https://make.fun/bounties/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
+[![make.fun bounty](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772.svg)](https://make.fun/bounty/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
+[![rank](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/visioyou/shedidntquit/rank.svg)](https://make.fun/bounty/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
+[![reward](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/visioyou/shedidntquit/reward.svg)](https://make.fun/bounty/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
 
 A farewell card that looks finished — and would quietly humiliate the woman
 receiving it. Maya did not quit; she was fired, and her manager ordered a
